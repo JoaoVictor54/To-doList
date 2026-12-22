@@ -1,0 +1,17 @@
+
+.container{
+    display: flex;
+    flex-direction:row-reverse ;
+    justify-content: center;
+    
+    
+}
+
+.caixa{
+    background-color: rgb(202, 196, 196);
+    width: 33vw;
+    height: 100vh;
+    margin: 5px;
+    border-radius: 10px;
+
+}
