@@ -1,5 +1,5 @@
 import {useState} from "react"
-
+import styles from "./List.module.css"
 
 
 
@@ -9,8 +9,17 @@ function List(){
     
     let [strLista, setStrLista] = useState(["make the bed","brush the teeth","walk the dog"])
 
-    let liLista = strLista.map((element,index)=> <div><input type="checkbox"/><li key={index}>{element}</li></div>)
+    let liLista = strLista.map((element,index)=> <div><input type="checkbox" onClick={()=>checked(index)} /><li key={index} id={index}>{element}</li></div>)
 
+
+
+    function checked(ind){
+        let palavra = document.getElementById(ind)
+        
+        palavra.className == styles.checked? (palavra.className = "") :  (palavra.className = styles.checked)
+
+
+    }
     function add(){
         let input = document.getElementById("input");
 
