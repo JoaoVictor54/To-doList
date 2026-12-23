@@ -15,10 +15,12 @@ function List(){
         let input = document.getElementById("input");
 
         setStrLista([...strLista,input.value])
+        input.value = ""
     }
     function remove(){
         let input = document.getElementById("input");
         setStrLista(strLista.filter((element, index)=> element !== input.value))
+        input.value = ""
 
     }
 
